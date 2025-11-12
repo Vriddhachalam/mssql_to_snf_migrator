@@ -38,7 +38,7 @@ import snowflake.connector as sf
 from dotenv import load_dotenv
 from PyQt5 import QtCore, QtWidgets
 from PyQt5.QtCore import QUrl
-from PyQt5.QtGui import QDesktopServices
+from PyQt5.QtGui import QDesktopServices, QIcon
 from PyQt5.QtWidgets import (
     QApplication,
     QButtonGroup,
@@ -748,6 +748,7 @@ class MainWindow(QMainWindow):
         install_excepthook(self.log)
 
         self.setWindowTitle("MS SQL→ Snowflake Data Migrator")
+        self.setWindowIcon(QIcon("app.ico"))
         self.resize(1000, 750)
         self.threadpool = QtCore.QThreadPool()
 
