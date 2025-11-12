@@ -41,14 +41,7 @@ Hey there! This is a cool, easy-to-use desktop app we built using PyQt and Panda
 ### 💻 Development
 Follow these quick steps:
 
-1. Grab the Code:
-```bash
-git clone [your-repo-link]
-cd sql-to-snowflake-migrator
-```
-
-
-2. Set Up Your Environment (Smart Idea!):
+1. Set Up Your Environment (Smart Idea!):
 It's best to use a virtual environment so things don't get messy with your other Python projects.
 
 ```bash
@@ -57,8 +50,7 @@ source venv/bin/activate  # For Mac/Linux users
 # venv\Scripts\activate   # For Windows users
 ```
 
-
-3.Install the Libraries:
+2.Install the Libraries:
 All the necessary parts—like the Snowflake connector, Pandas, and PyQt6—are listed in requirements.txt.
 ```bash
 pip install -r requirements.txt
